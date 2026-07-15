@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "HomeView",
+      "pageSourceFile": "src/main/ets/pages/HomeView.ets",
+      "buildFunction": "HomeViewBuilder"
+    }
+  ]
+}
